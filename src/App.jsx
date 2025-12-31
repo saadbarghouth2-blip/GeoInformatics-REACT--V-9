@@ -13,7 +13,7 @@ import WhyChooseUs from "./components/WhyChooseUs";
 import Stats from "./components/Stats";
 import Technologies from "./components/Technologies";
 import GISInsights from "./components/GISInsights";
-import Training from "./components/Training/Training";
+import Training from "./components/training/Training";
 import ScrollToTop from "./components/ScrollToTop";
 import Testimonials from "./components/Testimonials";
 import Team from "./components/Team";
